@@ -1,6 +1,4 @@
-On The Fly Wiki Page
-
-***
+####Quickly port the map
 
 If you want to port the changes on OTF quickly to all available maps 
 
