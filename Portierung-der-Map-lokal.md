@@ -1,6 +1,6 @@
-### Step 1
-####bat-Datei erstellen mit folgendem Inhalt:
-
+##### Step 1
+####bat-Datei erstellen
+(Im Verzeichnis der Editor-Missionen)
 
 
 ```
@@ -41,3 +41,12 @@ del "./TvT_OnTheFly%var%.Altis\.*"
 
 pause
 ```
+
+##### Step 2
+####@set var=_v086 ändern, um Version zu setzen
+
+##### Step 3
+#### Bat ausführen und MAGIC bewundern
+
+##### Step 4
+#### Alle portierten Missionen uploaden
