@@ -46,7 +46,7 @@ pause
 `@set var=_v086` ändern, um Version zu setzen
 
 ##### Step 3
-Bat ausführen und MAGIC bewundern
+Bat ausführen und MAGIC bewundern. Script pausiert am Ende und kann geschlossen werden.
 
 ##### Step 4
 Alle portierten Missionen uploaden
