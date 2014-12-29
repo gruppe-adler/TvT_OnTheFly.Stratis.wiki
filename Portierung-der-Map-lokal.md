@@ -1,5 +1,5 @@
 ##### Step 1
-####bat-Datei erstellen
+*bat-Datei erstellen*
 (Im Verzeichnis der Editor-Missionen)
 
 
@@ -43,10 +43,10 @@ pause
 ```
 
 ##### Step 2
-####@set var=_v086 ändern, um Version zu setzen
+*´@set var=_v086´ ändern, um Version zu setzen*
 
 ##### Step 3
-#### Bat ausführen und MAGIC bewundern
+*Bat ausführen und MAGIC bewundern*
 
 ##### Step 4
-#### Alle portierten Missionen uploaden
+*Alle portierten Missionen uploaden*
