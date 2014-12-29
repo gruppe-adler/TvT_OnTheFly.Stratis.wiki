@@ -43,7 +43,9 @@ pause
 ```
 
 ##### Step 2
-´@set var=_v086´ ändern, um Version zu setzen
+´
+@set var=_v086
+´ ändern, um Version zu setzen
 
 ##### Step 3
 Bat ausführen und MAGIC bewundern
