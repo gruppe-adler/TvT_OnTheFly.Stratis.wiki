@@ -49,4 +49,4 @@ pause
 Bat ausführen und MAGIC bewundern. Script pausiert am Ende und kann geschlossen werden.
 
 ##### Step 4
-Alle portierten Missionen uploaden
+Alle portierten Missionsordner markieren, rechtsklick "createPBO", PBOs uploaden
