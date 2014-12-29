@@ -1,8 +1,5 @@
 ##### Step 1
-*bat-Datei erstellen*
-(Im Verzeichnis der Editor-Missionen)
-
-
+Create OTFport.bat in editor mission folder with the following content:
 ```
 @set var=_v086
 
@@ -43,10 +40,10 @@ pause
 ```
 
 ##### Step 2
-`@set var=_v086` ändern, um Version zu setzen
+Change first line `@set var=_v086` to another number to change map version.
 
 ##### Step 3
-Bat ausführen und MAGIC bewundern. Script pausiert am Ende und kann geschlossen werden.
+Execute bat-File and see the magic. You may close the window after completion (it will pause at the end).
 
 ##### Step 4
-Alle portierten Missionsordner markieren, rechtsklick "createPBO", PBOs uploaden
+Mark all created mission directories, right click, "createPBO" (you will need cPBO for this). Upload your map in TS Missions-Bastelstube
