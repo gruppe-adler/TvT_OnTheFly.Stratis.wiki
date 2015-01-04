@@ -6,4 +6,6 @@ If you want to port the changes on OTF quickly to all available maps
 
 2) if 1 is not true, add your map with correct coordinates
 
-3) go to [Automatic-local-map-porting](https://github.com/gruppe-adler/TvT_OnTheFly.Desert_E/wiki/Automatic-local-map-porting) and follow the instructions
+3) edit batch file for correct new version (first line) and execute
+
+4) select all generated directories and createPBO
